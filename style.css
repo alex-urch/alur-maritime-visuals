@@ -336,7 +336,7 @@ nav {
     height: auto;
     object-fit: cover;
     border-radius: 8px;
-    box-shadow: 0 4px 50px rgb(255 255 255 / 0.7);
+    box-shadow: 0 4px 30px rgb(255 255 255 / 0.3);
 }
 
 .oldyoutubelink {
