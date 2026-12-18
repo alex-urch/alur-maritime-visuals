@@ -122,7 +122,7 @@ nav {
     align-items: center;
     gap: 32px;
     max-width: 640px;
-    margin: 100px auto;
+    margin: 25px auto;
     padding: 32px;
     background: rgb(255 255 255 / 0.85);
     border-radius: 12px;
@@ -193,6 +193,15 @@ nav {
     margin-bottom: 30px;
 }
 
+/* tagline is an h2 for page structure, but styled to match the h1 above it */
+.profile-text .profile-tagline {
+    font-size: 26px;
+    font-family: "neuzeit-grotesk", sans-serif;
+    font-weight: 700;
+    color: #3c3c3c;
+    margin: 0;
+}
+
 .profile-text p {
     margin-top: 0px;
 }
@@ -249,7 +258,7 @@ nav {
 }
 
 .main-content {
-    padding: 0 16px;
+    padding: 0 10px;
     background-image: url('pictures/alur-pic-logo.png');
     background-repeat: no-repeat;
     background-size: 100% auto;
@@ -261,12 +270,102 @@ nav {
 .main-content {
     display: flex;
     flex-direction: column;
-    gap: 50px;
+    gap: 10px;
 }
 
 .main-content > * {
     width: 100%;
 }
+
+
+
+
+.services-sections {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0px;
+    overflow: hidden;
+    background: rgb(255 255 255 / 0.7);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgb(0 0 0 / 0.04);
+}
+
+.services-sections-top {
+    display: flex;
+    align-items: normal;
+    justify-content: space-between;
+    gap: 0px;
+}
+
+.services-sections-photo {
+    width: 120px;
+    height: 300px;
+    border-radius: 0%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.services-sections-text {
+    flex: 1;
+    text-align: center;
+}
+
+.service-card {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+.service-card-text {
+    flex: 1;
+    padding: 32px;
+}
+
+.service-card-image {
+    display: block;
+    height: 220px;
+    width: auto;
+    min-width: 0;
+    flex-shrink: 0;
+}
+
+.service-card h1 {
+   color: #232323
+}
+
+.service-card h2 {
+    font-size: 20px;
+    font-family: "neuzeit-grotesk", sans-serif;
+    font-weight: 700;
+    color: #323232;
+    margin-bottom: 0px;
+}
+
+.service-card h3 {
+    font-size: 15px;
+    font-weight: 400;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 14px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+.service-card ul {
+    padding-left: 20px;
+}
+
+.service-card li {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
 
 .no-bg .main-content {
     background-image: none;
@@ -352,6 +451,19 @@ nav {
         margin: 40px auto;
         padding: 20px;
     }
+    
+    .service-card {
+        flex-direction: column;
+    }
+
+    /* the badge is tall and narrow, so centre it at a set height rather than full width */
+    .service-card-image {
+        height: 220px;
+        align-self: center;
+        margin-bottom: 24px;
+    }
+
+
 
     .portfolio-items {
           grid-template-columns: minmax(0, 1fr);
@@ -378,7 +490,8 @@ nav {
         width: 130px;
     }
 
-    .profile-text h1 {
+    .profile-text h1,
+    .profile-text .profile-tagline {
         font-size: 22px;
     }
     .nav-links a {
